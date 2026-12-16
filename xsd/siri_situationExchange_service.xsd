@@ -150,7 +150,7 @@ Rail transport, Roads and road transport
 					<xsd:group ref="SituationExchangeRequestPolicyGroup"/>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of request. Fixed 
 </xsd:documentation>
@@ -512,7 +512,7 @@ If false or omitted, each subscription response will contain the full informatio
 					</xsd:group>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of response. Fixed 
 </xsd:documentation>
@@ -620,7 +620,7 @@ If false or omitted, each subscription response will contain the full informatio
 					<xsd:element ref="SituationExchangePermissions" minOccurs="0"/>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of response. Fixed 
 </xsd:documentation>

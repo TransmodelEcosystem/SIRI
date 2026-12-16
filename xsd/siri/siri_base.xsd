@@ -95,7 +95,7 @@ Rail transport, Roads and road transport.
 			<xsd:group ref="ResponseGroup"/>
 			<xsd:element ref="Extensions" minOccurs="0"/>
 		</xsd:choice>
-		<xsd:attribute name="version" type="xsd:NMTOKEN" use="optional" default="2.1"/>
+		<xsd:attribute name="version" type="xsd:NMTOKEN" use="optional" default="2.3"/>
 	</xsd:complexType>
 	<!--== Requests ===================================================================== -->
 	<xsd:group name="RequestGroup">
@@ -291,7 +291,7 @@ Rail transport, Roads and road transport.
 				<xsd:sequence>
 					<xsd:element ref="AbstractFunctionalServiceCapabilitiesRequest"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" use="optional" default="2.1"/>
+				<xsd:attribute name="version" type="VersionString" use="optional" default="2.3"/>
 			</xsd:extension>
 		</xsd:complexContent>
 	</xsd:complexType>

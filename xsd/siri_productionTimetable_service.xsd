@@ -136,7 +136,7 @@ Rail transport, Roads and road transport
 					<xsd:group ref="ProductionTimetableRequestPolicyGroup"/>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of request. Fixed.</xsd:documentation>
 					</xsd:annotation>
@@ -279,7 +279,7 @@ If false each subscription response will contain the full information as specifi
 				<xsd:sequence>
 					<xsd:group ref="ProductionTimetablePayloadGroup"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of response. fixed.</xsd:documentation>
 					</xsd:annotation>
@@ -406,7 +406,7 @@ Careful: Journeys which themselves fall outside the ValidityPeriod, but which ar
 					<xsd:element ref="ProductionTimetablePermissions" minOccurs="0"/>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of response. fixed.</xsd:documentation>
 					</xsd:annotation>

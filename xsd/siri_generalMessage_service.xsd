@@ -123,7 +123,7 @@ Rail transport, Roads and road transport
 					<xsd:group ref="GeneralMessageRequestPolicyGroup"/>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of request. Fixed 
 </xsd:documentation>
@@ -200,7 +200,7 @@ Rail transport, Roads and road transport
 					<xsd:group ref="GeneralMessagePayloadGroup"/>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of response. Fixed 
 </xsd:documentation>
@@ -348,7 +348,7 @@ Rail transport, Roads and road transport
 					<xsd:element ref="GeneralMessagePermissions" minOccurs="0"/>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>
 Version number of response. Fixed 
