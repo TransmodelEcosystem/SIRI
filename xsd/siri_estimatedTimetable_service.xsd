@@ -346,7 +346,7 @@ The server will automatically proceed with 'false' if capability is not supporte
 			<xsd:documentation>Payload part of Estimated Timetable Delivery.</xsd:documentation>
 		</xsd:annotation>
 		<xsd:sequence>
-			<xsd:element name="EstimatedJourneyVersionFrame" type="EstimatedVersionFrameStructure" maxOccurs="unbounded">
+			<xsd:element name="EstimatedJourneyVersionFrame" type="EstimatedVersionFrameStructure" minOccurs="0" maxOccurs="unbounded">
 				<xsd:annotation>
 					<xsd:documentation>Estimated Journeys of a common TIMETABLE VERSION FRAME, grouped by timetable version.</xsd:documentation>
 				</xsd:annotation>
