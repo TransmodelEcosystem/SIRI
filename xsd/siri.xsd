@@ -177,7 +177,7 @@ Rail transport, Roads and road transport.
 				<xsd:group ref="ResponseGroup"/>
 				<xsd:element ref="Extensions" minOccurs="0"/>
 			</xsd:choice>
-			<xsd:attribute name="version" type="VersionString" default="2.1"/>
+			<xsd:attribute name="version" type="VersionString" default="2.3"/>
 		</xsd:complexType>
 	</xsd:element>
 	<!--== Requests ===================================================================== -->
@@ -491,7 +491,7 @@ In the context of SIRI-ET, for example, a baseline of a journey is synonymous to
 					</xsd:group>
 					<xsd:group ref="SiriServiceCapabilitiesRequestGroup"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1"/>
+				<xsd:attribute name="version" type="VersionString" default="2.3"/>
 			</xsd:extension>
 		</xsd:complexContent>
 	</xsd:complexType>
@@ -528,7 +528,7 @@ In the context of SIRI-ET, for example, a baseline of a journey is synonymous to
 				<xsd:sequence>
 					<xsd:group ref="SiriServiceCapabilitiesResponseGroup"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1"/>
+				<xsd:attribute name="version" type="VersionString" default="2.3"/>
 			</xsd:extension>
 		</xsd:complexContent>
 	</xsd:complexType>

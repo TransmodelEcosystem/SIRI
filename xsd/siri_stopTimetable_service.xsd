@@ -123,7 +123,7 @@ Rail transport, Roads and road transport
 					<xsd:group ref="StopTimetableRequestPolicyGroup"/>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of request. Fixed 
 </xsd:documentation>
@@ -227,7 +227,7 @@ If false each subscription response will contain the full information as specifi
 					<xsd:group ref="StopTimetablePayloadGroup"/>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of response. Fixed 
 </xsd:documentation>
@@ -332,7 +332,7 @@ If false each subscription response will contain the full information as specifi
 					<xsd:element ref="StopTimetablePermissions" minOccurs="0"/>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of response. Fixed 
 </xsd:documentation>

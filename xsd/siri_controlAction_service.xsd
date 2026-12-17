@@ -223,7 +223,7 @@ Rail transport, Roads and road transport
 					<xsd:group ref="ControlActionRequestPolicyGroup"/>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of request.  
 </xsd:documentation>
@@ -250,7 +250,7 @@ Rail transport, Roads and road transport
 						</xsd:annotation>
 					</xsd:element>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" use="optional" default="2.1"/>
+				<xsd:attribute name="version" type="VersionString" use="optional" default="2.3"/>
 			</xsd:extension>
 		</xsd:complexContent>
 	</xsd:complexType>
@@ -321,7 +321,7 @@ If false each subscription response will contain the full information as specifi
 					</xsd:element>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of response. Fixed 
 		</xsd:documentation>
@@ -521,7 +521,7 @@ If false each subscription response will contain the full information as specifi
 					<xsd:element ref="ControlActionPermissions" minOccurs="0"/>
 					<xsd:element ref="Extensions" minOccurs="0"/>
 				</xsd:sequence>
-				<xsd:attribute name="version" type="VersionString" default="2.1">
+				<xsd:attribute name="version" type="VersionString" default="2.3">
 					<xsd:annotation>
 						<xsd:documentation>Version number of response. Fixed </xsd:documentation>
 					</xsd:annotation>
